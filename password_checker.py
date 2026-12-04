@@ -1,3 +1,5 @@
+#This project checks how strong a password is based of length, uppercase, lowercase, numbers, and symbols
+
 password = input("Enter a password: ")
 score = 0
 
